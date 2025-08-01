@@ -1,0 +1,17 @@
+.container_badge {
+    padding: 8px 16px;
+    border-radius: 5px;
+    background: #ccc;
+    color: #000;
+    font-size: 16px;
+}
+
+.success {
+    background: #43a931;
+    color: #fff;
+}
+
+.info {
+    background: #3153a9;
+    color: #fff;
+}

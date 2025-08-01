@@ -1,0 +1,22 @@
+.container_hero_section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 70vh;
+    padding: 24px;
+    text-align: center;
+}
+/* descedente */
+.container_hero_section h1 {
+    color: #fff;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.container_hero_section h2 {
+    font-size: 48px;
+    color: #1B8CFF;
+    line-height: 1.2;
+    margin: 0;
+} 
